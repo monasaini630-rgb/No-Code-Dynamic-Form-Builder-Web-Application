@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>No-Code Form Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Create Form (No-Code)</h1>
+
+    <label>Form Title</label>
+    <input type="text" id="formTitle" placeholder="Enter form title" />
+
+    <div id="fields"></div>
+
+    <div class="field-controls">
+      <select id="fieldType">
+        <option value="text">Text</option>
+        <option value="email">Email</option>
+        <option value="number">Number</option>
+        <option value="select">Dropdown</option>
+      </select>
+      <input type="text" id="fieldLabel" placeholder="Field Label" />
+      <input type="text" id="fieldOptions" placeholder="Options (comma separated)" />
+      <button id="addField">Add Field</button>
+    </div>
+
+    <button id="saveForm" onclick="saveForm()">Save Form</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
